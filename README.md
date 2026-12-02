@@ -191,22 +191,28 @@ create_analysis_plots(
 
 ## Citation
 
-If you use this benchmark, please cite the radio-galaxy signal model on which
-its astrophysical simulations are based:
+If you use this benchmark, please cite **A Cross-Domain Simulator and Benchmark
+for Uncertainty Quantification in Global 21-cm Inference**, accepted at the
+**Sim2Science Workshop at NeurIPS 2026**, and available as
+[arXiv:2611.30444](https://arxiv.org/abs/2611.30444):
 
 ```bibtex
-@article{reis2020radio,
-  title = {High-redshift radio galaxies: a potential new source of 21-cm
-           fluctuations},
-  author = {Reis, Itamar and Fialkov, Anastasia and Barkana, Rennan},
-  journal = {Monthly Notices of the Royal Astronomical Society},
-  volume = {499},
-  number = {4},
-  pages = {5993--6008},
-  year = {2020},
-  doi = {10.1093/mnras/staa3091}
+@inproceedings{tutt2026crossdomain,
+  title = {A Cross-Domain Simulator and Benchmark for Uncertainty
+           Quantification in Global 21-cm Inference},
+  author = {Tutt, Jacob and Bevins, Harry and Alvey, James and Anstey, Dominic
+            and Cumner, John and de Lera Acedo, Eloy and Fialkov, Anastasia},
+  booktitle = {Sim2Science Workshop at NeurIPS 2026},
+  year = {2026},
+  eprint = {2611.30444},
+  archivePrefix = {arXiv},
+  primaryClass = {astro-ph.CO},
+  url = {https://arxiv.org/abs/2611.30444}
 }
 ```
+
+Please also cite [Reis, Fialkov & Barkana (2020)](https://doi.org/10.1093/mnras/staa3091)
+for the underlying radio-galaxy signal model.
 
 ## Documentation
 

@@ -1,0 +1,408 @@
+{
+  "convention": "CMB-subtracted antenna temperature",
+  "subtracted_temperature_K": 2.725,
+  "status": "complete",
+  "files": {
+    "dataset_00/observation_00.npy": {
+      "original_sha256": "e68ea9af41662fe249f3756740e7369a2fdc828701ba78e6ab314255cb7e98a4",
+      "corrected_sha256": "b7bbddc6a5d7d538e25504f98d47a0e8ebb07930570f9e28bd8fa5567c0e7a3a"
+    },
+    "dataset_01/observation_01.npy": {
+      "original_sha256": "58f8ceeb8dee1df7ae332f12d9bc703c9de7c7fc6ab910752c8f848b51366e93",
+      "corrected_sha256": "09c74f1f17d993d7565925bffd3b5a6849d28a34ed8b47a89d51cbf6aed76a60"
+    },
+    "dataset_02/observation_02.npy": {
+      "original_sha256": "138f2f4d4abfc4a04980ffc99be69a3c684e407946431248c28fb5555561384a",
+      "corrected_sha256": "9b29bbc588eef9b46f0e480f9a419efe05a836a55b959084d8ce49584549b239"
+    },
+    "dataset_03/observation_03.npy": {
+      "original_sha256": "70b24860604cd2c243202c9eecc68586690a9008eade9f88e8aefdc2dee7c1cf",
+      "corrected_sha256": "9ede7d01b24ce94ab0d2bf480675193d9af0078a1cff12b10929d765d7c4b0aa"
+    },
+    "dataset_04/observation_04.npy": {
+      "original_sha256": "2b90bd419b20e1e8d4e9abe84add096c227667e731dea8a40a7d27d15f4813d6",
+      "corrected_sha256": "bf63c7dbed7fe95920fcc3c943515bc3372548ec9b998be186a623c3a7084f50"
+    },
+    "dataset_05/observation_05.npy": {
+      "original_sha256": "620a80579a00dd6e99adb378df65bc22d999710d80c56263fa40f0400871aadb",
+      "corrected_sha256": "ff5762447c2962bbb8b86de8c2532e7b48d84419ed2b30b22b03367b9f45fb1e"
+    },
+    "dataset_06/observation_06.npy": {
+      "original_sha256": "f3ae6a1c79aea5b31f3e1819b7a5014c25d8ba14f611f48ee89965d746e631cb",
+      "corrected_sha256": "0afde7a3dbd79f6675189e5a4d8690409a32dcf9924a0bab587c9d095c831f8c"
+    },
+    "dataset_07/observation_07.npy": {
+      "original_sha256": "03e859a19a9b77e6c423a2392459887246047d937a4fba5ce7f5f43032da4577",
+      "corrected_sha256": "9119e112d5324545d4a66f07ee2b9871f1c26ee22bed59c19d351e16e3f055d5"
+    },
+    "dataset_08/observation_08.npy": {
+      "original_sha256": "2bdcd9ba53e8d25955a930f0fb0fce056600870e01752b55c0ba0bbe65bed229",
+      "corrected_sha256": "3fa078905234504229fd5913bbe934a60a14adb5771f4f1eed6474432392ab7a"
+    },
+    "dataset_09/observation_09.npy": {
+      "original_sha256": "cdec0563dc5d4a3c1c1e92dd6bde714b95273ebd78eae58c21063688b54c2ba0",
+      "corrected_sha256": "ebfa6334c70f774c8a0b55e9dc1768b69c736cbcf6048d3c91ab85c24d017a4f"
+    },
+    "dataset_10/observation_10.npy": {
+      "original_sha256": "f7dfaab0fd79091489bea73ccf93366677ff2699c357be89328e0bea1608b4b2",
+      "corrected_sha256": "36db0d250036ee125fb01f4b2d0f6e001d44e0d1ebaa7b8ea803b2b2faef70f2"
+    },
+    "dataset_11/observation_11.npy": {
+      "original_sha256": "97b920fda6c40651f43ae9d4c0a0b3108e2c58dba002bab282ccd6961dae5f1a",
+      "corrected_sha256": "ef8f848d252b82324c343fc7bde5c6194d2a59df1fefa376d3008443d40543d4"
+    },
+    "dataset_12/observation_12.npy": {
+      "original_sha256": "5680f8cb9f2409b6ea5a7cb6b249055e98ab1af096eca5cc5ee75fe480997d12",
+      "corrected_sha256": "1f55d305d98002bc8c924feddd5055e43e824c925d2632d704cb3ad993a575e9"
+    },
+    "dataset_13/observation_13.npy": {
+      "original_sha256": "3a6acee8f32c83f9d6f84ca923f1851137847cdf59c809349af69660f7deedd6",
+      "corrected_sha256": "285c95a5df25bb33609130908ea2501c60ef34861f97cf0cba9e99bd8e00ff65"
+    },
+    "dataset_14/observation_14.npy": {
+      "original_sha256": "325033f9538160547a04d9c9d4b1ee0364c080f74fd0a7f52143cc11cc0990a4",
+      "corrected_sha256": "9b91142da7855fb431d8d6fb87781b59ddecede3323fd5a1b1d3a4feb77e23b7"
+    },
+    "dataset_15/observation_15.npy": {
+      "original_sha256": "7fb9fe675700cc5c36ec9d3c473a4e58b3e2d2bcbfc3e7622091c4cad7971ed3",
+      "corrected_sha256": "cdb598213a6456515e64853cd5100d83eaba6cf4e181272bdeb7d124f6da0478"
+    },
+    "dataset_16/observation_16.npy": {
+      "original_sha256": "65bc3cc5116718e138d6556c172e552ba41874a1e389b46cd6c8e9039614b429",
+      "corrected_sha256": "e4d923f6571e962799b709b3ce7d64fb51b8752fca8e25825be0a59d46aeb126"
+    },
+    "dataset_17/observation_17.npy": {
+      "original_sha256": "1a5f9ee52763783e27f7d999f329c3670f2077c0ff906019605800ea20a00cba",
+      "corrected_sha256": "955fe86727f068272ef699d742989ec6b66cac8dffd0c97b8395fad6cd847551"
+    },
+    "dataset_18/observation_18.npy": {
+      "original_sha256": "313c6c81a0ad468dc4c29daa78c83e87705556847128802aa44ee472ad5349b9",
+      "corrected_sha256": "711c1af2074a12c9160b5bde89cbcb03b394270abf208a24baa75ad72f5b9b6f"
+    },
+    "dataset_19/observation_19.npy": {
+      "original_sha256": "5c1c1f5f9d5a3d1b2c0449da545dcbf77888d2857ddb3acef894871502d58515",
+      "corrected_sha256": "9516262b9991bf1791c36c0379cbe75a1d209a344bb8cc81a3c71d1bb24cbda5"
+    },
+    "dataset_20/observation_20.npy": {
+      "original_sha256": "60ec7a4d8a28bfdb9727f8702c2998e46d5ecab327786edde1e5199c19b008af",
+      "corrected_sha256": "95fcc905bec9bc3ee73d0fd92b2534b5b5390ebeb5556989b20d80d9bb41c9ef"
+    },
+    "dataset_21/observation_21.npy": {
+      "original_sha256": "56390b1aca542a74e95f067bd5132f547ff425d1b73738e29a7d99012dd12e8d",
+      "corrected_sha256": "396df1a4d05cbe0a5c70ceed0f594925676dd04dad30e19e8701a9efda6ec88e"
+    },
+    "dataset_22/observation_22.npy": {
+      "original_sha256": "a5d82c6d55bfc4751c0b4a789760dcbb656030308acacf3bd90f7861c1d64796",
+      "corrected_sha256": "689ab5cd714332dc7d3aa5779d62ac09c6e722cbe2b0482abe1c7f546ccf6ac8"
+    },
+    "dataset_23/observation_23.npy": {
+      "original_sha256": "cdd31f9978be3d88ac0b6dfe89aa0ef24310bbdb0b8201521d24ae577ad690be",
+      "corrected_sha256": "3dae06e89c23fbc86927b386022019584f0e77a26257d1dcc81669555c5ba96e"
+    },
+    "dataset_24/observation_24.npy": {
+      "original_sha256": "97f719dbb51ab9fd9fcb08eee6a37f1eae2a7360abd1dbe744091f97094dc99b",
+      "corrected_sha256": "73134cecc64af182f794d1ac70ed8412a66c31d38e1b3ccab15d5a62d1a779db"
+    },
+    "dataset_25/observation_25.npy": {
+      "original_sha256": "dd6561a9cfdb508a4ca7adf5efe4e3d6bbc2e4b1dd725f440b7cb6f98d8423e6",
+      "corrected_sha256": "5e627e55b144d5a64538d76d4b4d1a85a7dac97c552588b70536bdd6c715010d"
+    },
+    "dataset_26/observation_26.npy": {
+      "original_sha256": "220e39b61e6b81e3c81b5980e528a3ecbb30741e80f6bd608479c4a76cf14384",
+      "corrected_sha256": "a0d2929600df3c9c8762327238384e37f67fa32cd12aaba7d1cc5778f4b9714f"
+    },
+    "dataset_27/observation_27.npy": {
+      "original_sha256": "e9c91689de266e7449c7eac5ee120a703ce9abf7ca8455f68dc9f7264f2bb88e",
+      "corrected_sha256": "29592d482dfa5b5643eb33254cdb923127011800cf9d7dc8341971a23c3e7841"
+    },
+    "dataset_28/observation_28.npy": {
+      "original_sha256": "a1f1cb7833ab625e8267e8d40795a07ce7105ff2de2f1d1dbc2271405d842ef7",
+      "corrected_sha256": "dbdb80298bcfd2c408f83364ee103f9adfa73ed22ea93973b6c29f3c37e5f64c"
+    },
+    "dataset_29/observation_29.npy": {
+      "original_sha256": "98576ba453081e9c68bc8e264e3cbd9f44e1b87ebb9f2cba4393ba7690811154",
+      "corrected_sha256": "6cb1cf18d5051b7b1e00f93454b7b27dd9867036f262ce917db8f3959f3e15ba"
+    },
+    "dataset_30/observation_30.npy": {
+      "original_sha256": "a80a7657ae7ba583891043c9208888204bc400a62c023c5956fb7489b03038b2",
+      "corrected_sha256": "4e145666b72753f582350440ac3e090d634a8a54d50e7b90e1edd2318cfa45c9"
+    },
+    "dataset_31/observation_31.npy": {
+      "original_sha256": "3f2770ec832cfe2bffef7e56152ebfecdfc8af1e5b319c9d8eefcea6ed0dfea4",
+      "corrected_sha256": "d79777aafb238e111d7bae115a57a1d20d2cd70e2731c7eef0e92d3db266d147"
+    },
+    "dataset_32/observation_32.npy": {
+      "original_sha256": "1696007cc40f339a877e9def87f198c576512034543dcb8ad0eca488b202692b",
+      "corrected_sha256": "4533e2e5ee1c24ee2d7e81404fc2151ccb429740b518de2bdd0c7ac69a954f1d"
+    },
+    "dataset_33/observation_33.npy": {
+      "original_sha256": "252cfd5611b4d682ab5d7ac6c2d08f797a9a4a6ec3d803782ec84465c8f854cb",
+      "corrected_sha256": "8da2c86665dc45257f0a321702e45ed9aa5581e4742a6416660a8e5534e709a5"
+    },
+    "dataset_34/observation_34.npy": {
+      "original_sha256": "24470c044de337c74097f02320a7f88054fafe967ae40f99a6bc773616d4e9ac",
+      "corrected_sha256": "3f9cf7be93cf7ceeae73fe869afa549f43975e4436fae35645725d056f7e5789"
+    },
+    "dataset_35/observation_35.npy": {
+      "original_sha256": "4310f5bd6014a673c599d87b076d4415f8b244aca59b4247c315cbabbb6a5fd8",
+      "corrected_sha256": "0be0b7d19b93ce4f1f88c49fd9474b132a98f0ad41a11aa06b7ed39ba525e744"
+    },
+    "dataset_36/observation_36.npy": {
+      "original_sha256": "3decc4cc7e83d5c491429dbeeeb6b5a9b6aaa5551583b705031fa5b07fca9f97",
+      "corrected_sha256": "c3802d5bfb8299766512618cd59f5476ac0f97bd57b936d8400da17f26fbdaf2"
+    },
+    "dataset_37/observation_37.npy": {
+      "original_sha256": "8b97ac6b8a71eb6e353da7b90df00af7784498ca0d0dd4aeb3b8e9f0941799df",
+      "corrected_sha256": "2bcfd7c5c104a1e00fde8b465036da4c450d0c910e48d88b55aa276e02fee7d7"
+    },
+    "dataset_38/observation_38.npy": {
+      "original_sha256": "d3f90b516fa61e2d4a712145b8da52e1f7180c38795c4e6ec4d3c6227fcbb2a1",
+      "corrected_sha256": "ae8c877eb55e7f2160adf0269fa9b41716958f920823c7b21c62517e7f675961"
+    },
+    "dataset_39/observation_39.npy": {
+      "original_sha256": "7b50027d5beb9da0c9e419c30cf4ee5a3262e52c5dfe1490ad0f7f0596d460b1",
+      "corrected_sha256": "80d4433c64e78e84bf939d25dc032933acc375fc33ea39eb9cb0364e17035692"
+    },
+    "dataset_40/observation_40.npy": {
+      "original_sha256": "d7625953ad8c88aa5b5cd9bd3f5460f000e2f46ab71d3bc9822d503dc59860ac",
+      "corrected_sha256": "93debbb81bce7d81dd27b0475a52f0d23ccd484fc9111161c45fa75dd6905085"
+    },
+    "dataset_41/observation_41.npy": {
+      "original_sha256": "f7b6f7c10ae3c098b8da9e191fe5f615b30dca3a1864709f684878b2086cb9d8",
+      "corrected_sha256": "8bd97891a61982066cbadc561ed68126b89bda3a57b24561fe28aa53b6e7d915"
+    },
+    "dataset_42/observation_42.npy": {
+      "original_sha256": "f59f3c499bc90730bf2a5ea2cee215e036dcd04e12a17f6a55c11e13cbb969f4",
+      "corrected_sha256": "3d1cad56a64220744cedc33015f7fac0f750060bac1ec0bde14edd7e887b084d"
+    },
+    "dataset_43/observation_43.npy": {
+      "original_sha256": "1372dec232c775a5b9813803d17f7905c15554dbdff87983af322f92a93661dc",
+      "corrected_sha256": "032030df6f60713e2977cdbc2d4c4da386d9ab7e1b3e6ff287f01bb8b244114d"
+    },
+    "dataset_44/observation_44.npy": {
+      "original_sha256": "a2aa838c136bebf5af3c1890ebd883e6abb5489b1d55c96e6ce96905c377d870",
+      "corrected_sha256": "eee83d5f59ec774d7bed02b77270f25afb36ce7fce116b16af1dcad2cb8ef9b6"
+    },
+    "dataset_45/observation_45.npy": {
+      "original_sha256": "8429168fa2afc38b71eec12fac04a9ba7a7e28f9e364edd86b979af073be15a3",
+      "corrected_sha256": "543a536fd8499826eab6215efcf171d134cfa78a76e94afe55e50b4e3245e80d"
+    },
+    "dataset_46/observation_46.npy": {
+      "original_sha256": "b6854e1b932658e99046910f50cb534c5fc9eb5b09d707f94f1d44b99a0d83e2",
+      "corrected_sha256": "b0292d4894ae137deb9c320b8848db7f9502079b2d8c0970ddce83bc8dce06b3"
+    },
+    "dataset_47/observation_47.npy": {
+      "original_sha256": "84737537ef73a5233dd2b6b8900edc4e13bf9db73c0556e73c727342c8f11584",
+      "corrected_sha256": "84e8bb940fe0ae44c57741b7cf9b502e6aaf8190593c7cb8c1732c0083c68581"
+    },
+    "dataset_48/observation_48.npy": {
+      "original_sha256": "b0b36a7fcb5864e4f84bc589ea74300223789b93b6c1fec7713fb7991c5b6e5e",
+      "corrected_sha256": "88b422b3f0f7890cfccea9572a490dc9f907f97c1e08e13afb562a9c42e42ff4"
+    },
+    "dataset_49/observation_49.npy": {
+      "original_sha256": "9a3008d76470e90e9603e07cd98bb9611f87436207a5e81abb3c84a8267a87a0",
+      "corrected_sha256": "c97470d2d54696eb3ee8e959b7983921aba9d18e84dacfe82ef2e736583b54f1"
+    },
+    "dataset_50/observation_50.npy": {
+      "original_sha256": "e1441add7725d15c0d96b314159e5e810d19edd009624e1072418444e90d0fed",
+      "corrected_sha256": "0374a75b2a6966c9ea4e3439201e00ba858992e750f454b38122e8f7dc858af7"
+    },
+    "dataset_51/observation_51.npy": {
+      "original_sha256": "f2545b21404a21949e66d71478e5828b098092e1bd7fc216231355005e2d992a",
+      "corrected_sha256": "6cbe630b245cee85ed9a0e1531ecb5ca7bbfb5ff49e5525cd0cf88afd939871a"
+    },
+    "dataset_52/observation_52.npy": {
+      "original_sha256": "b7c84c12ff2561104f19b9313d72ae2940bce395ebe1756ab2a5e154051961cb",
+      "corrected_sha256": "a63ca0714cc29ec5486e731389e0ae85ebc723448a843413449bd212e609c47a"
+    },
+    "dataset_53/observation_53.npy": {
+      "original_sha256": "0b31ec70af6e5a222c7d246c5ece3e2719ea920784aef2a3ed24da5e381be188",
+      "corrected_sha256": "79c19848e8f56db468df70d902842e1b2b1317b6ded75558c19e6d0fee4981be"
+    },
+    "dataset_54/observation_54.npy": {
+      "original_sha256": "bcca521ec23d89fe881cf961007f1a2f55f091e85a113faf759848477c057134",
+      "corrected_sha256": "ccf2329fee9b60167c4c158f565b489bfe4dad66651301f90995b075782046d6"
+    },
+    "dataset_55/observation_55.npy": {
+      "original_sha256": "d20aec2df0646a6266b90d7cb6d88d15fd5c434daff4e2b33571b51d7cae57f4",
+      "corrected_sha256": "d7f8162d4366346bfa62236516e4a88b785a44ab570cd3e2554abc6ce5e62cd7"
+    },
+    "dataset_56/observation_56.npy": {
+      "original_sha256": "93b953ba25e52f3470c14b0518243d0f04b043841c8276b24092e25df4f48cd9",
+      "corrected_sha256": "c9c642fb28ce6c63c16885ceb3c76630614fae777c287066d711a6b7db6ad80c"
+    },
+    "dataset_57/observation_57.npy": {
+      "original_sha256": "aaf2d756c7ea017888df7ba46fad0273d46d05c9d2657b2753da2094d6f5f68e",
+      "corrected_sha256": "d665532fc6bfb7a75f71d29fe3686a9a11b9bb0100cda84465aa03b91bcbfb46"
+    },
+    "dataset_58/observation_58.npy": {
+      "original_sha256": "d9823f28601a99cef4db0980138e002d3b1a8696db82b224436078aaf2753417",
+      "corrected_sha256": "50d56a42326feac25937f5fd7760ae64f2cd56d93a80cda2ef3253bf4c3ee4db"
+    },
+    "dataset_59/observation_59.npy": {
+      "original_sha256": "7be24d4709b898b294e23ab78ebfaa6dbad55d02e11f08376a7a9d10cad7eeff",
+      "corrected_sha256": "e9b12c567db835f2639b98a328949e0f15d4e2257b2f4178631a2ddb4aa2a85b"
+    },
+    "dataset_60/observation_60.npy": {
+      "original_sha256": "46633dbf82bfa675311f90dc9df17a2b41399b642da06503b50964842c675d44",
+      "corrected_sha256": "e6178dad4cb3cb54ff73a7284c8330147ccd04eec4874ce22b0257154b1aa9e9"
+    },
+    "dataset_61/observation_61.npy": {
+      "original_sha256": "7256a560ec7468f71e499762c5ddc5321e058db74ae99cc91ae10e661a054bd2",
+      "corrected_sha256": "a703bd93e3f8affd22e6bc9f70a75ef90435cdd5083f0211a5c8c70fd7f3d8a0"
+    },
+    "dataset_62/observation_62.npy": {
+      "original_sha256": "e574644f59f5ef7648d051731d063c1aae38ee991c2e20a8eadd2ecf58cc54fe",
+      "corrected_sha256": "a9413e6565d1cccedf49d311185f2a598cb4366f1d0f4d9883269301092877f7"
+    },
+    "dataset_63/observation_63.npy": {
+      "original_sha256": "4159887a0855c4ef3396570fc661ab521d50659de08d87005581813623242646",
+      "corrected_sha256": "de1ebd7757a9dd340325ef8ec5a83981811757022c3a5fbb36ca9b46c75a4a08"
+    },
+    "dataset_64/observation_64.npy": {
+      "original_sha256": "57bc54a550971a3acf09e556a557e58b0c96a7be94ccc7f4c2f318ab424a67fa",
+      "corrected_sha256": "b3f8995fb5152c08ac4dedc88f3ee25e3b1814dab789b0321923ee4dc5b22c3e"
+    },
+    "dataset_65/observation_65.npy": {
+      "original_sha256": "e55ea08b665ac976fd1c810cddd23ed3e02f313fdb8b9d247be1f34c73aaf93f",
+      "corrected_sha256": "55045698e1d071fdb615498bb109a58681f38c8fc81654b71db1ea5ef0254ff9"
+    },
+    "dataset_66/observation_66.npy": {
+      "original_sha256": "44ed851ee597366c08c0d2cfcb5fdcad911c4888c3eef22232081582c5ed463c",
+      "corrected_sha256": "7d97907f86dbe030c41856a4df58d4967ac185936dc974e8fda89ee3646c2cc5"
+    },
+    "dataset_67/observation_67.npy": {
+      "original_sha256": "105d5113dc38c55936ca1b4db4413471bc5a6931430ce9ceb2f517ef2ae7f983",
+      "corrected_sha256": "1ba0bf666bc4fba0791a241066cd52eed8b1233f7e5e80b1801086313c3391f5"
+    },
+    "dataset_68/observation_68.npy": {
+      "original_sha256": "394095146e9742b58870a01e0bdab353b7a66002b5498b61fd10bc675899d3d7",
+      "corrected_sha256": "a582b777bb2bd40a15e567e8386152ffc6684af5361d4edcab312b3a33dea591"
+    },
+    "dataset_69/observation_69.npy": {
+      "original_sha256": "8a4541f6e4938eb249e94c0a10f6aa3769c1358c44af0be54bf493c291e0c1c7",
+      "corrected_sha256": "71eb7aa6d26525df1663ab670a4b3cd2c7e5d9e5953ac636a4f82d9039a8431f"
+    },
+    "dataset_70/observation_70.npy": {
+      "original_sha256": "382b83b5376b55aa1211eb526a12ad3a44ddfb09e97c22d455d49b401f5f5f5c",
+      "corrected_sha256": "f8d9c979a5e0ce8c32dcc307cf264a33295ecc92ecdf92b0a0d782658bd39bd9"
+    },
+    "dataset_71/observation_71.npy": {
+      "original_sha256": "c99daa9a4d33f0c74acb4aa77f86a570eb133ffff32fd0bc822cabb030951a71",
+      "corrected_sha256": "c6ef1c059df9ece4d075828927ae932bf0daadfdaa40c6b043ae74224a269769"
+    },
+    "dataset_72/observation_72.npy": {
+      "original_sha256": "c4b0bf78966ef0e31e4f0748788e14c9a04c438c6587516916dce7f1e09461e8",
+      "corrected_sha256": "a7eb0fcccba778e187eca64a4eea26e7cfd136323ef209656e266680dc7d7893"
+    },
+    "dataset_73/observation_73.npy": {
+      "original_sha256": "27c40b800a9a82d198f891f8cc1188022cae2b0df6c2642088c9cf5efc8e1413",
+      "corrected_sha256": "1ba5fabf62b23beb471a5194e8a633de136ac50b1ccedb015318da98fba61c3a"
+    },
+    "dataset_74/observation_74.npy": {
+      "original_sha256": "43cf0536dee6f887187b7ace78c5eb8d698215ff0c9b07c2afe821ca41ab53c9",
+      "corrected_sha256": "830f5934e7a1e4f0a48aa35cb99c6d21930d5c8ae429bb0bdb46866bdf002ffa"
+    },
+    "dataset_75/observation_75.npy": {
+      "original_sha256": "68827a6419cd484512c7e9414e63dd0a6af5563b63051e045c83aacf42764663",
+      "corrected_sha256": "712890364f586c347dbf5800f7d170af5b190a89016c2dbc101934fe877fb880"
+    },
+    "dataset_76/observation_76.npy": {
+      "original_sha256": "85bba1c798425c70a25eacea47c6032e4e839e8a5891b6785b3da928c2fbf92e",
+      "corrected_sha256": "07352741da8cf684d3c07120cfa9cdb6ccc0f19f0f44ca2734ac7a6210eee80c"
+    },
+    "dataset_77/observation_77.npy": {
+      "original_sha256": "6085109c7d5a82cf64cdea3bc22ab7c650008332c72e4bd1ad15a1fcf656a9ef",
+      "corrected_sha256": "5a627102477188d420a6915d6c84a569527c713f94ec3a3f60b93045f47a4573"
+    },
+    "dataset_78/observation_78.npy": {
+      "original_sha256": "cac337900d36e9d604fedd1eee4649ddb4d6472d55d12e74063485c9eb4e400d",
+      "corrected_sha256": "7b3e7e5d65a12f43d8c7355963d417fb0282a780bb5800e1dc85b3bfba8c8433"
+    },
+    "dataset_79/observation_79.npy": {
+      "original_sha256": "4a0b2285a5051bb58acf140be2a72d818d3c3883a66faf64f76f331e5613c7ab",
+      "corrected_sha256": "333d4b9c80b5e4dd2a31ce1edc44e60c9bcd103832a103543bfb7fb8e3bc9457"
+    },
+    "dataset_80/observation_80.npy": {
+      "original_sha256": "064e2a09960a7f7366ae5d79d551289f197d865515653e0aa8b27ac118c0500f",
+      "corrected_sha256": "d5b2091bda63bed580b8c534c929390b3b127cc2c0a6ae362e40bf8d4df812e8"
+    },
+    "dataset_81/observation_81.npy": {
+      "original_sha256": "4acb1c67126d662549fc4d7580ddd0a44a14cf9c5e8994aa7321e52ebcddad7f",
+      "corrected_sha256": "005e0074d763978f9ad9fd3c1106487db30da202fff0a5ee8439583a746ed0ff"
+    },
+    "dataset_82/observation_82.npy": {
+      "original_sha256": "73188f96665e2d024a39a60c8ad25bcac13fc597ef9353762e3474d0b0d52908",
+      "corrected_sha256": "ca8d9471c559a1e9b6e096310661bb23001f69ddfb48fb6c2e974ac7efc24b38"
+    },
+    "dataset_83/observation_83.npy": {
+      "original_sha256": "bc748187a46db697d7e9dea4fa5a423d3b3baf3dceb97be7d178fb84cf1c9635",
+      "corrected_sha256": "15f1aac110fc3daf5b4ed675c31c8b0489e6e54f461afe6f9d8d5b343a2f10f0"
+    },
+    "dataset_84/observation_84.npy": {
+      "original_sha256": "857be007cdaf34ee14ebb57ab1bc51e002bb85b0aeea6fd2dfb18fa1d1c9765f",
+      "corrected_sha256": "71f5f31f36df15f812e250c1e9f831a57c0b80ec9943c50bfcd345df547d504e"
+    },
+    "dataset_85/observation_85.npy": {
+      "original_sha256": "d2ab1419074010aa884e96bd7b1d4ea5824a37f616891508d75d539da346e2e9",
+      "corrected_sha256": "ff9e0364d084f1569302519285b79e4d0894692484ab8a1d4ffa2fc83038f096"
+    },
+    "dataset_86/observation_86.npy": {
+      "original_sha256": "4aeb9868242f881f6820c0f933b29ff437ba84f7424898354a91a7e13f70c4b4",
+      "corrected_sha256": "f61b15f1af21d6652425431f83523682a4edaf197fe7f83ab25fbd5ecbc581d0"
+    },
+    "dataset_87/observation_87.npy": {
+      "original_sha256": "6730eca6508194557d416aa01445ae0144bd889cd557fd07ca65115ca3dbc58c",
+      "corrected_sha256": "8ddcca46324ecee46a6bd7c96a2a1e83ed165deeb79f41217d89774e3fb2baf4"
+    },
+    "dataset_88/observation_88.npy": {
+      "original_sha256": "66aa4b132a78a819d729b7d32ddc924fb64b6e3fb596fe567b0cb91f3bcc67a9",
+      "corrected_sha256": "30fb72968086986ddd9e5df3a21a5a476e05c39f4bc0699823466a75672bd26c"
+    },
+    "dataset_89/observation_89.npy": {
+      "original_sha256": "400cad177e81b2065afa3a9bc27a8ccc19d56b8799eb5a20934f32b751b40941",
+      "corrected_sha256": "4012dbc6d3c725f0147a663077bce73b22d7fe8c1a1d5cf6b5d5e6928204ec16"
+    },
+    "dataset_90/observation_90.npy": {
+      "original_sha256": "71bfa644e4f1cb9f298c5298300218c71fbcc834a5d31e8eb502e23ef152345a",
+      "corrected_sha256": "d88274efad28d61a23c6aa8a158ddff114734e9b9f7d9ed030e0e9ebded14c41"
+    },
+    "dataset_91/observation_91.npy": {
+      "original_sha256": "8f916c0a59e662a532f36e31c3434cfbf6e0bf8f1cdeb7dc0f5862769f277a24",
+      "corrected_sha256": "b89d52b489293671e9eafdd4984ffd40688cb90c1b91712792ceaa9fa93171f4"
+    },
+    "dataset_92/observation_92.npy": {
+      "original_sha256": "83e5a1c4345aa8bad783bdcfbe0e4f35bb5c2ff76eb3f020dd7234f9f1dd7366",
+      "corrected_sha256": "bae48ae2302c446151877e586a3eee3aca37619da6a77093d90cae5cf0cbb52b"
+    },
+    "dataset_93/observation_93.npy": {
+      "original_sha256": "c1f61829f21bc471c584044696f37bc45f2e4163df53fd9f550cdeca36913390",
+      "corrected_sha256": "ea1a0033ac25983e04c5ce7c67c041766ba6e17e2649233f72e8982d7cff530d"
+    },
+    "dataset_94/observation_94.npy": {
+      "original_sha256": "3bfbbc51d8d57aacd589ccbad57fab741765782f6009910f5fb399e542ecd18f",
+      "corrected_sha256": "cf51ea648f0ce379836e132c8c7e0b2c1b6430b41accb6e3d5d50dc2bf1a86f2"
+    },
+    "dataset_95/observation_95.npy": {
+      "original_sha256": "b3849efdc7efeea75785f5e24e104b601b72a1f6a6ea528e21b665ad2624e052",
+      "corrected_sha256": "7a6f427effc39a4cec9a33d5f2121898f4bcdaed3cfa40f024be467dc95ddb27"
+    },
+    "dataset_96/observation_96.npy": {
+      "original_sha256": "eebc33b04457e019e66b3769d5385d3a955ae5139ea37a2d3f56ba4701df8416",
+      "corrected_sha256": "9f5f4955440a881a04f80c59c410c69db584f6d99c63f4f141b874044dac1d88"
+    },
+    "dataset_97/observation_97.npy": {
+      "original_sha256": "bbfbfc667889d95541ac1fca96dda89ace0a89af0907dee06a204c16bc3d03d2",
+      "corrected_sha256": "b7f4a1bcd08cfa01ee3966fad15cbd51e3406b311d59fc35696a880b273ca7d8"
+    },
+    "dataset_98/observation_98.npy": {
+      "original_sha256": "633ac41845ccff9b7f67f730e973af21334ab7fbc24fe0abc020b84ac0fd32cf",
+      "corrected_sha256": "51bd90eeed6d4aab139b6db1baf7e4efaf9cb22d6bfc99673b39f178951d6b3f"
+    },
+    "dataset_99/observation_99.npy": {
+      "original_sha256": "e71e972267c984c49276e5351fa03ac4e8ff486c351bf793991c3e3d9aee17d9",
+      "corrected_sha256": "c00102d2b2801dcb774b30b6c94f84269ae192ac13b24c6d7866dd7364d27b24"
+    }
+  },
+  "reference_evaluation_note": "reference_evaluation.npz likelihood scalars use CMB-subtracted dataset 0; its parameter vectors and forward spectrum are unchanged."
+}

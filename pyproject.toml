@@ -38,4 +38,5 @@ global21cm_benchmark = [
     "inference_tensors/*.npy",
     "inference_tensors/*.npz",
     "simulated_data/*/*.npy",
+    "simulated_data/observation_convention.json",
 ]

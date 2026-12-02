@@ -67,7 +67,8 @@ def load_dataset(index):
     Returns
     -------
     observation : jax.Array, shape (86, 37)
-        Frequency-time antenna-temperature data in K.
+        Frequency-time antenna-temperature data in K, with the fixed 2.725 K
+        CMB monopole already removed from the packaged file.
     signal : jax.Array, shape (86,)
         Injected global 21-cm profile in K. This is retained for validation and
         is never supplied to the likelihood.
@@ -137,7 +138,8 @@ def forward_model(beta, beam_scores, signal_parameters):
     Returns
     -------
     jax.Array, shape (86, 37)
-        Explicit foreground, beam and cosmological prediction in K.
+        Explicit foreground, beam and cosmological prediction in K, excluding
+        the fixed CMB monopole to match the packaged observations.
     """
     foreground, design = foreground_terms(beta)
 

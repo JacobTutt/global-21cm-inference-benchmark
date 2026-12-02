@@ -19,7 +19,7 @@ The package contains 100 directories under
 
 | File | Shape | Contents |
 | --- | --- | --- |
-| `observation_XX.npy` | `(86, 37)` | Frequency-time observation in K |
+| `observation_XX.npy` | `(86, 37)` | CMB-subtracted frequency-time observation in K |
 | `signal_XX.npy` | `(86,)` | Injected global 21-cm profile in K |
 | `parameters_XX.npy` | `(6,)` | Injected continuous signal parameters |
 
